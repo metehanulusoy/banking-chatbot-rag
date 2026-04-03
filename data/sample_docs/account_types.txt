@@ -1,0 +1,16 @@
+HESAP TÜRLERİ VE AÇILIŞ KOŞULLARI
+
+1. Vadesiz Mevduat Hesabı
+Vadesiz mevduat hesabı, müşterilerin istedikleri zaman para yatırıp çekebildikleri temel bankacılık hesabıdır. Hesap açılışı için kimlik belgesi (TC kimlik kartı veya pasaport) ve adınıza kayıtlı bir telefon numarası yeterlidir. 18 yaş üstü tüm Türkiye Cumhuriyeti vatandaşları herhangi bir şubeye gelerek veya mobil uygulama üzerinden vadesiz hesap açabilir. Hesap açılışında herhangi bir ücret alınmamaktadır. Vadesiz hesaplara uygulanan faiz oranı yıllık %0'dır.
+
+2. Vadeli Mevduat Hesabı
+Vadeli mevduat hesabı, belirli bir süre boyunca paranızı bankada tutmanız karşılığında faiz kazandığınız hesaptır. Minimum yatırım tutarı 1.000 TL'dir. Vade seçenekleri: 32 gün, 91 gün, 181 gün ve 365 gündür. Vadeli hesap faiz oranları TCMB politika faizine göre belirlenir ve güncel oranlar internet şubesi veya mobil uygulamadan görüntülenebilir. Vade bitmeden para çekilmesi halinde faiz ödenmez.
+
+3. Döviz Hesabı
+Döviz hesabı, yabancı para cinsinden tasarruf yapmanızı sağlar. USD, EUR, GBP ve altın cinsinden hesap açılabilir. Döviz hesabı açmak için vadesiz TL hesabınızın bulunması gerekmektedir. Minimum tutar yoktur. Döviz alış-satış işlemlerinde banka kuru uygulanır.
+
+4. Altın Hesabı
+Altın hesabı, fiziksel altın almadan gram altın biriktirmenizi sağlar. Minimum 0,01 gram altın alınabilir. Altın hesabı açılışı ücretsizdir. Altın fiyatları anlık olarak güncellenir ve mobil uygulamadan takip edilebilir.
+
+5. Genç Hesabı (18-25 Yaş)
+18-25 yaş arası müşterilere özel avantajlı hesap paketidir. Hesap işletim ücreti alınmaz. Ek kart ücretsiz sunulur. EFT ve havale işlemlerinde %50 indirim uygulanır.

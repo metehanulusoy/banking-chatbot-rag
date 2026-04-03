@@ -1,0 +1,22 @@
+SIK SORULAN SORULAR (SSS)
+
+S: İnternet şubesi şifremi unuttum, ne yapmalıyım?
+C: İnternet şubesi giriş ekranındaki "Şifremi Unuttum" bağlantısına tıklayarak TC kimlik numaranız ve kayıtlı cep telefonu numaranız ile yeni şifre oluşturabilirsiniz. Alternatif olarak 444 0 XXX müşteri hizmetleri hattını arayabilir veya en yakın şubeye başvurabilirsiniz.
+
+S: Mobil uygulama ile hangi işlemleri yapabilirim?
+C: Mobil uygulama üzerinden hesap açma, para transferi (EFT, havale, FAST), kredi başvurusu, kredi kartı başvurusu, fatura ödeme, yatırım işlemleri, döviz alım-satım, altın alım-satım, QR kod ile ödeme ve daha birçok işlem yapılabilmektedir.
+
+S: Hesabıma bloke konulmuş, ne yapmalıyım?
+C: Hesap blokesi çeşitli nedenlerle konulabilir: mahkeme kararı, icra takibi veya güvenlik şüphesi. Bloke nedenini öğrenmek için en yakın şubeye kimliğinizle başvurmanız gerekmektedir. Güvenlik kaynaklı blokelerde 444 0 XXX numaralı hattı arayabilirsiniz.
+
+S: Yurt dışından para transferi nasıl alırım?
+C: Yurt dışından para transferi almak için IBAN numaranızı ve SWIFT kodunuzu gönderici kişiye iletmeniz gerekmektedir. Bankanızın SWIFT kodu internet şubesi veya mobil uygulamadaki hesap detaylarından görüntülenebilir. Transfer süresi gönderici bankanın bulunduğu ülkeye göre 1-3 iş günü arasında değişmektedir.
+
+S: Kredi notumu nasıl öğrenebilirim?
+C: Kredi notunuzu (Findeks) mobil uygulamamız üzerinden ücretsiz olarak sorgulayabilirsiniz. Ayrıca Findeks resmi web sitesi (www.findeks.com) üzerinden de TC kimlik numaranızla sorgulama yapabilirsiniz.
+
+S: Hesap kapatma işlemi nasıl yapılır?
+C: Hesap kapatma işlemi için şubeye kimliğinizle başvurmanız gerekmektedir. Hesapta bakiye varsa önce bakiyenin çekilmesi veya transfer edilmesi gerekir. Hesaba bağlı kredi kartı, otomatik ödeme talimatı veya aktif kredi varsa önce bunların kapatılması gerekmektedir.
+
+S: Otomatik ödeme talimatı nasıl verilir?
+C: Otomatik ödeme talimatı internet şubesi, mobil uygulama veya şube aracılığıyla verilebilir. Elektrik, su, doğalgaz, telefon, internet ve sigorta faturaları için otomatik ödeme talimatı tanımlanabilir. Talimat verilen faturalar son ödeme tarihinde hesabınızdan otomatik olarak ödenir.
